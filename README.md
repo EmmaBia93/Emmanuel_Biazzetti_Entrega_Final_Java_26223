@@ -6,8 +6,8 @@ API REST para la gestión de un catálogo de artículos (id, nombre, precio). Pe
 
 ## Tecnologías utilizadas
 
-- Java 17
-- Spring Boot 3.2.5
+- Java 25
+- Spring Boot 4.2.0
 - Maven
 - Spring Web
 - Spring Data JPA + Hibernate
