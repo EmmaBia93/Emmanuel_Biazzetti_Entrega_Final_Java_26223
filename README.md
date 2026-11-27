@@ -77,4 +77,4 @@ Importar el archivo `Articulo API MySQL.postman_collection.json` (colección "Ar
 
 ## Grabación de las pruebas
 
-Link de YouTube: https://www.youtube.com/watch?v=LmI0VfXBJ6A
+Link de YouTube: https://youtu.be/__R0NIp_9NI
